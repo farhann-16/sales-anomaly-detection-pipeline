@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 import os
 import shutil
-from mainn import run_pipeline
+from src.main import run_pipeline
 
 # ======================
 # CONFIG PATHS
